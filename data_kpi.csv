@@ -1,0 +1,14 @@
+action,axe,domaine,kpi,reference,cible,unite
+Action 1 - Pilotage triple performance,Vie au travail,Social,Turnover,3 %,Maintenir ≤ 5 %,%
+Action 1 - Pilotage triple performance,Vie au travail,Social,Absentéisme,4 %,"≤ 4 % puis −0,5 pt",%
+Action 1 - Pilotage triple performance,Vie au travail,Social,Formation / employé,2 000 TND / pers / an,≥ 2 000 TND et suivi couverture,TND/pers/an
+Action 1 - Pilotage triple performance,Environnemental,Environnement,CO2 déplacements,14 633 kg (2025),≤ 13 000 kg,kg
+Action 1 - Pilotage triple performance,Environnemental,Environnement,Part du train,"8,72 % (2025)",≥ 10 %,%
+Action 1 - Pilotage triple performance,Gouvernance,Gouvernance,Décisions structurantes documentées,à formaliser,≥ 80 %,%
+Action 1 - Pilotage triple performance,Économique,Économique,Satisfaction client,suivi existant,+ trajectoire d’amélioration,qualitatif
+Action 2 - Réduction empreinte environnementale,Environnemental,Déplacements,CO2 total déplacements,14 633 kg,≤ 13 000 kg,kg
+Action 2 - Réduction empreinte environnementale,Environnemental,Déplacements,CO2 évité,8 510 kg,≥ 9 500 kg,kg
+Action 2 - Réduction empreinte environnementale,Environnemental,Déplacements,Part train,"8,72 %",≥ 10 %,%
+Action 2 - Réduction empreinte environnementale,Environnemental,IT / sobriété,Énergie totale liée aux déplacements (EEV),49 615 kWh,−5 %,kWh
+Action 2 - Réduction empreinte environnementale,Gouvernance,IT / sobriété,Taux réparation / réemploi matériel,pratique existante,≥ 70 %,%
+Action 2 - Réduction empreinte environnementale,Environnemental,IT / sobriété,Serveurs physiques en réduction,−1 serveur / an,−1 serveur / an,serveur/an
